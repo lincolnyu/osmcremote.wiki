@@ -1,0 +1,1 @@
+This provides web client based remote control solution for popular Raspberry PI media center system OSMC via its exposed http service. This solution is aiming to support most common modern Windows platforms.
